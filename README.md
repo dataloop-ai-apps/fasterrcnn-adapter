@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This repo is a model integration between the [Pytorch implementation of FasterRCNN](http://pytorch.org/vision/master/models/faster_rcnn.html) segmentation model and [Dataloop](https://dataloop.ai/)
+This repo is a model integration between the [Pytorch implementation of FasterRCNN](http://pytorch.org/vision/master/models/faster_rcnn.html) segmentation model and [DDOE](https://dataloop.ai/)
 
 The Faster R-CNN model, an enhancement of Fast R-CNN, incorporates a region proposal network (RPN) alongside the CNN model. Unlike Fast R-CNN, it efficiently utilizes the RPN to share full-image convolutional features with the detection network, allowing for nearly cost-free region proposals. Operating as a fully convolutional network, the RPN simultaneously predicts object bounds and objectness scores at each position. The RPN undergoes end-to-end training to generate high-quality region proposals, subsequently employed by Fast R-CNN for detection. The integration of RPN and Fast R-CNN into a unified network involves sharing their convolutional features, with the RPN guiding the unified network on where to focus attention.
 ## Requirements
@@ -13,12 +13,12 @@ The Faster R-CNN model, an enhancement of Fast R-CNN, incorporates a region prop
 * numpy==1.23.5
 * opencv-python==4.8.1.78
 * pillow==9.2.0
-* An account in the [Dataloop platform](https://console.dataloop.ai/)
+* An account in the [DDOE platform](https://console.dataloop.ai/)
 
   
 ## Installation
 
-To install the package and create the Faster R-CNN adapter, you will need a [project](https://developers.dataloop.ai/tutorials/getting_started/sdk_overview/chapter/#to-create-a-new-project) and a [dataset](https://developers.dataloop.ai/tutorials/data_management/manage_datasets/chapter/#create-dataset) in the Dataloop platform. The dataset should have [directories](https://developers.dataloop.ai/tutorials/data_management/manage_datasets/chapter/#create-directory) containing its training and validation subsets.
+To install the package and create the Faster R-CNN adapter, you will need a [project](https://developers.dataloop.ai/tutorials/getting_started/sdk_overview/chapter/#to-create-a-new-project) and a [dataset](https://developers.dataloop.ai/tutorials/data_management/manage_datasets/chapter/#create-dataset) in the DDOE platform. The dataset should have [directories](https://developers.dataloop.ai/tutorials/data_management/manage_datasets/chapter/#create-directory) containing its training and validation subsets.
 
 ### Installing in the Platform
 
@@ -128,7 +128,7 @@ Once the model is deployed, you can test it by going to the Model Management, se
 
 The best way to perform predictions in the platform is to add a "Predict Node" to a pipeline:
 
-Click [here](https://developers.dataloop.ai/onboarding/08_pipelines/) for more information on Dataloop Pipelines.
+Click [here](https://developers.dataloop.ai/onboarding/08_pipelines/) for more information on DDOE Pipelines.
 
 ### Predicting with the SDK
 
